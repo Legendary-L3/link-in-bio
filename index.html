@@ -3,9 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Personal links and bio">
-    <meta name="theme-color" content="#121212">
     <title>Your Name</title>
+    <meta name="description" content="Personal links and portfolio.">
+    <meta name="theme-color" content="#121212">
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; object-src 'none'; base-uri 'self';">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Your Name">
+    <meta property="og:description" content="Personal links and portfolio.">
+    <meta property="og:url" content="https://<your-username>.github.io/link-in-bio/">
+    <meta property="og:image" content="https://<your-username>.github.io/link-in-bio/og-image.jpg">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Name">
+    <meta name="twitter:description" content="Personal links and portfolio.">
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,10 +36,10 @@
         </header>
 
         <nav class="links" aria-label="Social Links">
-            <a href="https://x.com/yourhandle" class="btn" target="_blank" rel="noopener">X / Twitter</a>
-            <a href="https://instagram.com/yourhandle" class="btn" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://github.com/yourhandle" class="btn" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://linkedin.com/in/yourhandle" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://x.com/yourhandle" class="btn" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+            <a href="https://instagram.com/yourhandle" class="btn" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com/yourhandle" class="btn" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/yourhandle" class="btn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </nav>
     </main>
 </body>
